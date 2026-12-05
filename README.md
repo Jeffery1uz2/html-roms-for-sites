@@ -9,4 +9,4 @@ I want to emphasise how much this repository relies on aciderix's work. I obtain
 
 <h2>DMCA</h2>
 
-If a DMCA notice is sent to this repository I will remove all the HTML ROMs that are on this repo, but I will keep the emulator folders like /emulatorjs/ and /300games/, since neither of these feature any copyrighted assets. Please just don't take down my repo or strike my account, pretty please.
+If a DMCA notice is sent to this repository I will remove all the HTML ROMs that are on this repo; just don't strike my account, pretty please.
